@@ -1,0 +1,43 @@
+.wrapper{
+    border-width: 15px;
+    border-color: pink;
+    border-style: dashed;
+    border-radius: 40px ;
+    padding-left: 50px;
+    padding-bottom: 14px;
+    padding-top: 20px;
+    margin: 50px 30px ;
+}
+
+.pink_cycle{
+    width:100px;
+    height:100px;
+    background-color: aquamarine;
+    border-radius: 50%;
+}
+.header {
+    text-align: center;
+    color: red;
+    text-decoration: underline ;
+    cursor:pointer;
+    transition: 0.5s
+} 
+.header:hover{
+    color:yellowgreen;
+    font-size: larger;  
+}
+.unordered li  {
+    display: block;
+}
+.container div {
+    width: 50px;
+    height:50px
+    background-color yellow;
+    color:black;
+    margin:12px;
+}
+.container {
+    display:flex
+    flex-direction: row;
+    justify-content:cue-region
+}
